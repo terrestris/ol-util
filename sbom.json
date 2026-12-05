@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.3",
-  "serialNumber": "urn:uuid:c4d7bc65-f133-432f-960f-dc3dda29a037",
+  "serialNumber": "urn:uuid:7c6db7c3-c683-40ac-ace6-a7e981be1593",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-05T00:16:32.907Z",
+    "timestamp": "2026-12-05T03:35:22.983Z",
     "tools": [
       {
         "vendor": "CycloneDX",
@@ -1009,11 +1009,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/turf@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/turf@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "turf",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "a JavaScript library for performing geospatial operations with GeoJSON",
       "licenses": [
         {
@@ -1022,7 +1022,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/turf@7.4.0",
+      "purl": "pkg:npm/%40turf/turf@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1130,11 +1130,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/along@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/along@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "along",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates a point along a line at a specific distance",
       "licenses": [
         {
@@ -1143,7 +1143,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/along@7.4.0",
+      "purl": "pkg:npm/%40turf/along@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1161,11 +1161,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/bearing@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/bearing@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "bearing",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes two points and finds the geographic bearing between them.",
       "licenses": [
         {
@@ -1174,7 +1174,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/bearing@7.4.0",
+      "purl": "pkg:npm/%40turf/bearing@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1192,11 +1192,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/helpers@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/helpers@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "helpers",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Provides helper functions to create GeoJSON features, like points, lines, or areas on a map.",
       "licenses": [
         {
@@ -1205,7 +1205,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/helpers@7.4.0",
+      "purl": "pkg:npm/%40turf/helpers@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1223,11 +1223,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/invariant@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/invariant@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "invariant",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Lightweight utility for input validation and data extraction in Turf.js. Ensures GeoJSON inputs are in the correct format and extracts specific components like coordinates or geometries.",
       "licenses": [
         {
@@ -1236,7 +1236,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/invariant@7.4.0",
+      "purl": "pkg:npm/%40turf/invariant@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1254,11 +1254,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/destination@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/destination@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "destination",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "turf destination module",
       "licenses": [
         {
@@ -1267,7 +1267,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/destination@7.4.0",
+      "purl": "pkg:npm/%40turf/destination@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1285,11 +1285,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/distance@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/distance@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "distance",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Measures the straight-line distance between two points, like cities or landmarks.",
       "licenses": [
         {
@@ -1298,7 +1298,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/distance@7.4.0",
+      "purl": "pkg:npm/%40turf/distance@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1316,104 +1316,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/area@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "area",
-      "version": "7.4.0",
-      "description": "Calculates the geodesic area in square meters of one or more polygons.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/area@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/meta@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "meta",
-      "version": "7.4.0",
-      "description": "Provides tools for iterating over and manipulating GeoJSON objects.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/meta@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/bbox@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "bbox",
-      "version": "7.4.0",
-      "description": "Generates a bounding box around a GeoJSON feature.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/bbox@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/angle@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/angle@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "angle",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the angle formed by two adjacent segments.",
       "licenses": [
         {
@@ -1422,7 +1329,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/angle@7.4.0",
+      "purl": "pkg:npm/%40turf/angle@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1440,11 +1347,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/rhumb-bearing@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/rhumb-bearing@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "rhumb-bearing",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes two points and finds the bearing angle between them along a Rhumb line.",
       "licenses": [
         {
@@ -1453,7 +1360,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/rhumb-bearing@7.4.0",
+      "purl": "pkg:npm/%40turf/rhumb-bearing@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1471,12 +1378,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/bbox-polygon@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/area@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "bbox-polygon",
-      "version": "7.4.0",
-      "description": "Converts a bounding box to a GeoJSON polygon.",
+      "name": "area",
+      "version": "7.5.1",
+      "description": "Calculates the geodesic area in square meters of one or more polygons.",
       "licenses": [
         {
           "license": {
@@ -1484,7 +1391,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/bbox-polygon@7.4.0",
+      "purl": "pkg:npm/%40turf/area@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1502,11 +1409,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/bbox-clip@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/meta@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "meta",
+      "version": "7.5.1",
+      "description": "Provides tools for iterating over and manipulating GeoJSON objects.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/meta@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/bbox@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "bbox",
+      "version": "7.5.1",
+      "description": "Generates a bounding box around a GeoJSON feature.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/bbox@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/bbox-clip@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "bbox-clip",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a Feature and a bbox and clips the feature to the bbox using lineclip.",
       "licenses": [
         {
@@ -1515,7 +1484,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/bbox-clip@7.4.0",
+      "purl": "pkg:npm/%40turf/bbox-clip@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1533,12 +1502,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-clockwise@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/bbox-polygon@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "boolean-clockwise",
-      "version": "7.4.0",
-      "description": "Takes a ring and return true or false whether or not the ring is clockwise or counter-clockwise.",
+      "name": "bbox-polygon",
+      "version": "7.5.1",
+      "description": "Converts a bounding box to a GeoJSON polygon.",
       "licenses": [
         {
           "license": {
@@ -1546,7 +1515,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-clockwise@7.4.0",
+      "purl": "pkg:npm/%40turf/bbox-polygon@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1564,11 +1533,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/bezier-spline@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/bezier-spline@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "bezier-spline",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Smooths a line into a curve using Bézier splines, great for visualizing routes.",
       "licenses": [
         {
@@ -1577,7 +1546,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/bezier-spline@7.4.0",
+      "purl": "pkg:npm/%40turf/bezier-spline@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1595,11 +1564,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-concave@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-clockwise@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "boolean-clockwise",
+      "version": "7.5.1",
+      "description": "Takes a ring and return true or false whether or not the ring is clockwise or counter-clockwise.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/boolean-clockwise@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/boolean-concave@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-concave",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a polygon and return true or false as to whether it is concave or not.",
       "licenses": [
         {
@@ -1608,7 +1608,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-concave@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-concave@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1626,11 +1626,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-contains@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-contains@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-contains",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determines whether the second geometry is completely within the first geometry.",
       "licenses": [
         {
@@ -1639,7 +1639,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-contains@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-contains@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1657,42 +1657,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-point-on-line@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "boolean-point-on-line",
-      "version": "7.4.0",
-      "description": "Checks if a point lies directly on a line, like a path or road.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/boolean-point-on-line@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-point-in-polygon@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-point-in-polygon@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-point-in-polygon",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Checks if a point is inside an area, like a city boundary.",
       "licenses": [
         {
@@ -1701,7 +1670,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-point-in-polygon@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-point-in-polygon@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1779,12 +1748,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-split@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-point-on-line@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "line-split",
-      "version": "7.4.0",
-      "description": "Split a LineString by another GeoJSON Feature.",
+      "name": "boolean-point-on-line",
+      "version": "7.5.1",
+      "description": "Checks if a point lies directly on a line, like a path or road.",
       "licenses": [
         {
           "license": {
@@ -1792,7 +1761,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-split@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-point-on-line@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1810,11 +1779,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/geojson-rbush@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-split@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "line-split",
+      "version": "7.5.1",
+      "description": "Split a LineString by another GeoJSON Feature.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/line-split@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/geojson-rbush@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "geojson-rbush",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "GeoJSON implementation of RBush",
       "licenses": [
         {
@@ -1823,7 +1823,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/geojson-rbush@7.4.0",
+      "purl": "pkg:npm/%40turf/geojson-rbush@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1887,42 +1887,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-segment@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "line-segment",
-      "version": "7.4.0",
-      "description": "Creates line segments from a GeoJSON feature.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/line-segment@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-intersect@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-intersect@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-intersect",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes any LineString or Polygon GeoJSON and returns the intersecting point(s).",
       "licenses": [
         {
@@ -1931,7 +1900,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-intersect@7.4.0",
+      "purl": "pkg:npm/%40turf/line-intersect@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -1994,11 +1963,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/nearest-point-on-line@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-segment@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "line-segment",
+      "version": "7.5.1",
+      "description": "Creates line segments from a GeoJSON feature.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/line-segment@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/nearest-point-on-line@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "nearest-point-on-line",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the nearest point on a line to a given point",
       "licenses": [
         {
@@ -2007,7 +2007,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/nearest-point-on-line@7.4.0",
+      "purl": "pkg:npm/%40turf/nearest-point-on-line@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2025,11 +2025,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/truncate@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/truncate@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "truncate",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Truncates precision of GeoJSON coordinates.",
       "licenses": [
         {
@@ -2038,7 +2038,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/truncate@7.4.0",
+      "purl": "pkg:npm/%40turf/truncate@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2056,12 +2056,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-disjoint@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-crosses@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "boolean-disjoint",
-      "version": "7.4.0",
-      "description": "Checks if two geometries have no overlapping areas.",
+      "name": "boolean-crosses",
+      "version": "7.5.1",
+      "description": "Checks if two geometries cross each other.",
       "licenses": [
         {
           "license": {
@@ -2069,7 +2069,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-disjoint@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-crosses@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2087,42 +2087,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/polygon-to-line@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "polygon-to-line",
-      "version": "7.4.0",
-      "description": "Converts a polygon to a line string.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/polygon-to-line@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-equal@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-equal@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-equal",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determine whether two geometries of the same type have identical X,Y coordinate values",
       "licenses": [
         {
@@ -2131,7 +2100,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-equal@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-equal@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2179,11 +2148,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/clean-coords@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/clean-coords@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "clean-coords",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Removes redundant coordinates from a GeoJSON Geometry.",
       "licenses": [
         {
@@ -2192,7 +2161,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/clean-coords@7.4.0",
+      "purl": "pkg:npm/%40turf/clean-coords@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2210,11 +2179,104 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-overlap@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/polygon-to-line@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "polygon-to-line",
+      "version": "7.5.1",
+      "description": "Converts a polygon to a line string.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/polygon-to-line@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/boolean-disjoint@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "boolean-disjoint",
+      "version": "7.5.1",
+      "description": "Checks if two geometries have no overlapping areas.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/boolean-disjoint@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/boolean-intersects@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "boolean-intersects",
+      "version": "7.5.1",
+      "description": "Checks if two geometries overlap in any way.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/boolean-intersects@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/boolean-overlap@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-overlap",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Checks if two geometries have an area of overlap without one being completely contained inside the other.",
       "licenses": [
         {
@@ -2223,7 +2285,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-overlap@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-overlap@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2241,11 +2303,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-overlap@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-overlap@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-overlap",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes any LineString or Polygon and returns the overlapping lines between both features.",
       "licenses": [
         {
@@ -2254,7 +2316,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-overlap@7.4.0",
+      "purl": "pkg:npm/%40turf/line-overlap@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2302,73 +2364,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-intersects@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "boolean-intersects",
-      "version": "7.4.0",
-      "description": "Checks if two geometries overlap in any way.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/boolean-intersects@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-crosses@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "boolean-crosses",
-      "version": "7.4.0",
-      "description": "Checks if two geometries cross each other.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/boolean-crosses@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-parallel@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-parallel@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-parallel",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determine whether each segment of a line is parallel to the correspondent segment of another line.",
       "licenses": [
         {
@@ -2377,7 +2377,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-parallel@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-parallel@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2395,11 +2395,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-touches@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-touches@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-touches",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determine whether none of the points common to both geometries intersect the interiors of both geometries.",
       "licenses": [
         {
@@ -2408,7 +2408,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-touches@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-touches@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2426,11 +2426,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-valid@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-valid@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-valid",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Checks if the geometry is a valid according to the OGC Simple Feature Specification.",
       "licenses": [
         {
@@ -2439,7 +2439,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-valid@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-valid@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2533,11 +2533,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/boolean-within@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/boolean-within@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "boolean-within",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determines whether the first geometry is completely within the second geometry.",
       "licenses": [
         {
@@ -2546,7 +2546,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/boolean-within@7.4.0",
+      "purl": "pkg:npm/%40turf/boolean-within@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2564,11 +2564,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/buffer@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/buffer@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "buffer",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a buffer around a GeoJSON feature.",
       "licenses": [
         {
@@ -2577,7 +2577,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/buffer@7.4.0",
+      "purl": "pkg:npm/%40turf/buffer@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2746,11 +2746,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/center@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/center@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "center",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the central point of a GeoJSON feature, like a city or a park. Ideal for placing labels or markers.",
       "licenses": [
         {
@@ -2759,7 +2759,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/center@7.4.0",
+      "purl": "pkg:npm/%40turf/center@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2777,11 +2777,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/projection@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/projection@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "projection",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Provides tools for conversion between geographic coordinates and projected coordinates.",
       "licenses": [
         {
@@ -2790,7 +2790,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/projection@7.4.0",
+      "purl": "pkg:npm/%40turf/projection@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2808,11 +2808,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/clone@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/clone@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "clone",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Returns a cloned copy of the passed GeoJSON Object, including possible 'Foreign Members'.",
       "licenses": [
         {
@@ -2821,7 +2821,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/clone@7.4.0",
+      "purl": "pkg:npm/%40turf/clone@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2839,42 +2839,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/center-median@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "center-median",
-      "version": "7.4.0",
-      "description": "Takes a FeatureCollection of points and calculates the median center.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/center-median@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/center-mean@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/center-mean@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "center-mean",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a Feature or FeatureCollection and returns the mean center.",
       "licenses": [
         {
@@ -2883,7 +2852,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/center-mean@7.4.0",
+      "purl": "pkg:npm/%40turf/center-mean@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2901,11 +2870,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/centroid@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/center-median@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "center-median",
+      "version": "7.5.1",
+      "description": "Takes a FeatureCollection of points and calculates the median center.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/center-median@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/centroid@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "centroid",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Determines the geometric center of a polygon or shape.",
       "licenses": [
         {
@@ -2914,7 +2914,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/centroid@7.4.0",
+      "purl": "pkg:npm/%40turf/centroid@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2932,11 +2932,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/center-of-mass@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/center-of-mass@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "center-of-mass",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the “balance point” of irregular shapes, like a country outline.",
       "licenses": [
         {
@@ -2945,7 +2945,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/center-of-mass@7.4.0",
+      "purl": "pkg:npm/%40turf/center-of-mass@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -2963,11 +2963,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/convex@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/convex@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "convex",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a convex hull around points",
       "licenses": [
         {
@@ -2976,7 +2976,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/convex@7.4.0",
+      "purl": "pkg:npm/%40turf/convex@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3054,11 +3054,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/circle@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/circle@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "circle",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a point and calculates the circle polygon given a radius.",
       "licenses": [
         {
@@ -3067,7 +3067,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/circle@7.4.0",
+      "purl": "pkg:npm/%40turf/circle@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3085,11 +3085,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/clusters@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/clusters@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "clusters",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Group points into clusters based on their spatial proximity or properties.",
       "licenses": [
         {
@@ -3098,7 +3098,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/clusters@7.4.0",
+      "purl": "pkg:npm/%40turf/clusters@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3116,11 +3116,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/clusters-dbscan@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/clusters-dbscan@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "clusters-dbscan",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a set of points and partition them into clusters according to DBSCAN's data clustering algorithm.",
       "licenses": [
         {
@@ -3129,7 +3129,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/clusters-dbscan@7.4.0",
+      "purl": "pkg:npm/%40turf/clusters-dbscan@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3147,42 +3147,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/collect@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "collect",
-      "version": "7.4.0",
-      "description": "Merges a specified property from a FeatureCollection of points into a FeatureCollection of polygons.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/collect@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/clusters-kmeans@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/clusters-kmeans@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "clusters-kmeans",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a set of points and partition them into clusters using the k-means algorithm.",
       "licenses": [
         {
@@ -3191,7 +3160,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/clusters-kmeans@7.4.0",
+      "purl": "pkg:npm/%40turf/clusters-kmeans@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3239,11 +3208,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/concave@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/collect@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "collect",
+      "version": "7.5.1",
+      "description": "Merges a specified property from a FeatureCollection of points into a FeatureCollection of polygons.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/collect@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/combine@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "combine",
+      "version": "7.5.1",
+      "description": "Combines a FeatureCollection of Point, LineString, or Polygon features into MultiPoint, MultiLineString, or MultiPolygon features.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/combine@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/concave@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "concave",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a concave hull around points.",
       "licenses": [
         {
@@ -3252,7 +3283,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/concave@7.4.0",
+      "purl": "pkg:npm/%40turf/concave@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3360,11 +3391,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/tin@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/tin@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "tin",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a set of points and creates a Triangulated Irregular Network.",
       "licenses": [
         {
@@ -3373,7 +3404,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/tin@7.4.0",
+      "purl": "pkg:npm/%40turf/tin@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3391,42 +3422,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/combine@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "combine",
-      "version": "7.4.0",
-      "description": "Combines a FeatureCollection of Point, LineString, or Polygon features into MultiPoint, MultiLineString, or MultiPolygon features.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/combine@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/difference@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/difference@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "difference",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the difference between multiple polygons by clipping the subsequent polygon from the first.",
       "licenses": [
         {
@@ -3435,7 +3435,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/difference@7.4.0",
+      "purl": "pkg:npm/%40turf/difference@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3543,73 +3543,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/dissolve@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "dissolve",
-      "version": "7.4.0",
-      "description": "Dissolves a FeatureCollection of Polygon features.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/dissolve@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/flatten@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "flatten",
-      "version": "7.4.0",
-      "description": "Flattens any GeoJSON to a FeatureCollection",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/flatten@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/directional-mean@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/directional-mean@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "directional-mean",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates the average angle of a set of lines, measuring the trend of it.",
       "licenses": [
         {
@@ -3618,7 +3556,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/directional-mean@7.4.0",
+      "purl": "pkg:npm/%40turf/directional-mean@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3636,11 +3574,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/length@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/length@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "length",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": " Calculates the length of a line, perfect for paths or routes.",
       "licenses": [
         {
@@ -3649,7 +3587,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/length@7.4.0",
+      "purl": "pkg:npm/%40turf/length@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3667,11 +3605,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/distance-weight@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/dissolve@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "dissolve",
+      "version": "7.5.1",
+      "description": "Dissolves a FeatureCollection of Polygon features.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/dissolve@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/flatten@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "flatten",
+      "version": "7.5.1",
+      "description": "Flattens any GeoJSON to a FeatureCollection",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/flatten@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/distance-weight@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "distance-weight",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculate the influence or weight of points over an area based on their distances.",
       "licenses": [
         {
@@ -3680,7 +3680,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/distance-weight@7.4.0",
+      "purl": "pkg:npm/%40turf/distance-weight@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3698,42 +3698,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/envelope@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "envelope",
-      "version": "7.4.0",
-      "description": "Takes any number of features and returns a rectangular Polygon that encompasses all vertices.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/envelope@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/ellipse@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/ellipse@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "ellipse",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a Point and calculates the ellipse polygon given two semi-axes expressed in variable units and steps for precision.",
       "licenses": [
         {
@@ -3742,7 +3711,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/ellipse@7.4.0",
+      "purl": "pkg:npm/%40turf/ellipse@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3760,11 +3729,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/transform-rotate@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/transform-rotate@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "transform-rotate",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Rotates a geometry around its center or a given point.",
       "licenses": [
         {
@@ -3773,7 +3742,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/transform-rotate@7.4.0",
+      "purl": "pkg:npm/%40turf/transform-rotate@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3791,11 +3760,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/rhumb-destination@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/rhumb-destination@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "rhumb-destination",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates the destination point having travelled the given distance along a Rhumb line.",
       "licenses": [
         {
@@ -3804,7 +3773,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/rhumb-destination@7.4.0",
+      "purl": "pkg:npm/%40turf/rhumb-destination@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3822,11 +3791,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/rhumb-distance@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/rhumb-distance@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "rhumb-distance",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates the distance along a rhumb line between two points.",
       "licenses": [
         {
@@ -3835,7 +3804,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/rhumb-distance@7.4.0",
+      "purl": "pkg:npm/%40turf/rhumb-distance@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3853,11 +3822,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/explode@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/envelope@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "envelope",
+      "version": "7.5.1",
+      "description": "Takes any number of features and returns a rectangular Polygon that encompasses all vertices.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/envelope@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/explode@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "explode",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a feature or set of features and returns all positions as points.",
       "licenses": [
         {
@@ -3866,7 +3866,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/explode@7.4.0",
+      "purl": "pkg:npm/%40turf/explode@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3884,11 +3884,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/flip@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/flip@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "flip",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes input features and flips all of their coordinates.",
       "licenses": [
         {
@@ -3897,7 +3897,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/flip@7.4.0",
+      "purl": "pkg:npm/%40turf/flip@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3915,11 +3915,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/great-circle@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/great-circle@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "great-circle",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculate great circles routes as LineString or MultiLineString.",
       "licenses": [
         {
@@ -3928,7 +3928,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/great-circle@7.4.0",
+      "purl": "pkg:npm/%40turf/great-circle@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -3968,73 +3968,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/hex-grid@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "hex-grid",
-      "version": "7.4.0",
-      "description": "Creates a honeycomb-like grid of hexagons within a bounding box.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/hex-grid@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/intersect@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "intersect",
-      "version": "7.4.0",
-      "description": "Finds the shared area between two polygons.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/intersect@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/interpolate@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/interpolate@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "interpolate",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates an interpolated grid of points using the Inverse Distance Weighting method.",
       "licenses": [
         {
@@ -4043,7 +3981,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/interpolate@7.4.0",
+      "purl": "pkg:npm/%40turf/interpolate@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4061,11 +3999,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/point-grid@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/hex-grid@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "hex-grid",
+      "version": "7.5.1",
+      "description": "Creates a honeycomb-like grid of hexagons within a bounding box.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/hex-grid@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/intersect@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "intersect",
+      "version": "7.5.1",
+      "description": "Finds the shared area between two polygons.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/intersect@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/point-grid@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "point-grid",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a grid of points within a bounding box.",
       "licenses": [
         {
@@ -4074,7 +4074,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/point-grid@7.4.0",
+      "purl": "pkg:npm/%40turf/point-grid@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4092,42 +4092,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/triangle-grid@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "triangle-grid",
-      "version": "7.4.0",
-      "description": "Creates a triangular grid within a bounding box.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/triangle-grid@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/square-grid@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/square-grid@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "square-grid",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a square grid within a bounding box.",
       "licenses": [
         {
@@ -4136,7 +4105,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/square-grid@7.4.0",
+      "purl": "pkg:npm/%40turf/square-grid@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4154,11 +4123,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/rectangle-grid@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/rectangle-grid@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "rectangle-grid",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a grid of rectangular polygons with width and height consistent in degrees.",
       "licenses": [
         {
@@ -4167,7 +4136,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/rectangle-grid@7.4.0",
+      "purl": "pkg:npm/%40turf/rectangle-grid@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4185,11 +4154,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/isobands@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/triangle-grid@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "triangle-grid",
+      "version": "7.5.1",
+      "description": "Creates a triangular grid within a bounding box.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/triangle-grid@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/isobands@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "isobands",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a grid of values (GeoJSON format) and a set of threshold ranges. It outputs polygons that group areas within those ranges, effectively creating filled contour isobands.",
       "licenses": [
         {
@@ -4198,7 +4198,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/isobands@7.4.0",
+      "purl": "pkg:npm/%40turf/isobands@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4216,42 +4216,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/isolines@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "isolines",
-      "version": "7.4.0",
-      "description": "Generate contour lines from a grid of data.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/isolines@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/kinks@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/kinks@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "kinks",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a GeoJSON feature and returns points at all self-intersections.",
       "licenses": [
         {
@@ -4260,7 +4229,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/kinks@7.4.0",
+      "purl": "pkg:npm/%40turf/kinks@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4278,11 +4247,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-arc@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/isolines@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "isolines",
+      "version": "7.5.1",
+      "description": "Generate contour lines from a grid of data.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/isolines@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/line-arc@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-arc",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a circular arc, of a circle of the given radius and center point, between two bearings.",
       "licenses": [
         {
@@ -4291,7 +4291,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-arc@7.4.0",
+      "purl": "pkg:npm/%40turf/line-arc@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4309,73 +4309,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-offset@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "line-offset",
-      "version": "7.4.0",
-      "description": "Takes a line and returns a line at offset by the specified distance.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/line-offset@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-slice@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "line-slice",
-      "version": "7.4.0",
-      "description": "Useful for extracting only the part of a route between waypoints.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/line-slice@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-chunk@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-chunk@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-chunk",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Divides a LineString into chunks of a specified length.",
       "licenses": [
         {
@@ -4384,7 +4322,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-chunk@7.4.0",
+      "purl": "pkg:npm/%40turf/line-chunk@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4402,11 +4340,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-slice-along@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-slice-along@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-slice-along",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Useful for extracting only the part of a route between two distances.",
       "licenses": [
         {
@@ -4415,7 +4353,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-slice-along@7.4.0",
+      "purl": "pkg:npm/%40turf/line-slice-along@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4433,11 +4371,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/line-to-polygon@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/line-offset@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "line-offset",
+      "version": "7.5.1",
+      "description": "Takes a line and returns a line at offset by the specified distance.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/line-offset@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/line-slice@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "line-slice",
+      "version": "7.5.1",
+      "description": "Useful for extracting only the part of a route between waypoints.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/line-slice@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/line-to-polygon@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "line-to-polygon",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Converts line(s) to polygon(s).",
       "licenses": [
         {
@@ -4446,7 +4446,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/line-to-polygon@7.4.0",
+      "purl": "pkg:npm/%40turf/line-to-polygon@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4464,73 +4464,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/midpoint@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "midpoint",
-      "version": "7.4.0",
-      "description": "Takes two points and calculates a point midway between them geodesically.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/midpoint@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/moran-index@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "moran-index",
-      "version": "7.4.0",
-      "description": "Measures patterns of attribute values associated with features. Reveals whether similar values tend to occur near each other, or whether high or low values are interspersed",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/moran-index@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/mask@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/mask@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "mask",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes polygons or multipolygons and an optional mask, and returns an exterior ring polygon with holes.",
       "licenses": [
         {
@@ -4539,7 +4477,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/mask@7.4.0",
+      "purl": "pkg:npm/%40turf/mask@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4557,11 +4495,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/nearest-neighbor-analysis@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/midpoint@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "midpoint",
+      "version": "7.5.1",
+      "description": "Takes two points and calculates a point midway between them geodesically.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/midpoint@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/moran-index@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "moran-index",
+      "version": "7.5.1",
+      "description": "Measures patterns of attribute values associated with features. Reveals whether similar values tend to occur near each other, or whether high or low values are interspersed",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/moran-index@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/nearest-neighbor-analysis@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "nearest-neighbor-analysis",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates an index based the average distances between points in the dataset, thereby providing inference as to whether the data is clustered, dispersed, or randomly distributed within the study area.",
       "licenses": [
         {
@@ -4570,7 +4570,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/nearest-neighbor-analysis@7.4.0",
+      "purl": "pkg:npm/%40turf/nearest-neighbor-analysis@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4588,11 +4588,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/nearest-point@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/nearest-point@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "nearest-point",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the nearest point from a FeatureCollection of Features with Point geometries to a given point.",
       "licenses": [
         {
@@ -4601,7 +4601,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/nearest-point@7.4.0",
+      "purl": "pkg:npm/%40turf/nearest-point@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4619,11 +4619,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/nearest-point-to-line@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/nearest-point-to-line@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "nearest-point-to-line",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Returns the closest point, of a collection of points, to a line.",
       "licenses": [
         {
@@ -4632,7 +4632,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/nearest-point-to-line@7.4.0",
+      "purl": "pkg:npm/%40turf/nearest-point-to-line@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4650,11 +4650,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/point-to-line-distance@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/point-to-line-distance@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "point-to-line-distance",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates the distance between a given point and the nearest point on a line.",
       "licenses": [
         {
@@ -4663,7 +4663,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/point-to-line-distance@7.4.0",
+      "purl": "pkg:npm/%40turf/point-to-line-distance@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4681,11 +4681,42 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/planepoint@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/orthogonalize@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "orthogonalize",
+      "version": "7.5.1",
+      "description": "Squares up building footprints so their corners meet at right angles.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/orthogonalize@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/planepoint@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "planepoint",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a triangular plane as a polygon and a point within that triangle, and returns the z-value at that point.",
       "licenses": [
         {
@@ -4694,7 +4725,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/planepoint@7.4.0",
+      "purl": "pkg:npm/%40turf/planepoint@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4712,11 +4743,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/point-on-feature@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/point-on-feature@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "point-on-feature",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a Feature or FeatureCollection and returns a Point guaranteed to be on the surface of the feature.",
       "licenses": [
         {
@@ -4725,7 +4756,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/point-on-feature@7.4.0",
+      "purl": "pkg:npm/%40turf/point-on-feature@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4743,11 +4774,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/point-to-polygon-distance@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/point-to-polygon-distance@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "point-to-polygon-distance",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Calculates the distance from a point to the edges of a polygon or multi-polygon.",
       "licenses": [
         {
@@ -4756,7 +4787,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/point-to-polygon-distance@7.4.0",
+      "purl": "pkg:npm/%40turf/point-to-polygon-distance@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4774,11 +4805,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/points-within-polygon@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/points-within-polygon@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "points-within-polygon",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds points that fall within polygon(s).",
       "licenses": [
         {
@@ -4787,7 +4818,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/points-within-polygon@7.4.0",
+      "purl": "pkg:npm/%40turf/points-within-polygon@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4805,11 +4836,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/polygon-smooth@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/polygon-smooth@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "polygon-smooth",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Smooths a Polygon or MultiPolygon, based on Chaikin's algorithm.",
       "licenses": [
         {
@@ -4818,7 +4849,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/polygon-smooth@7.4.0",
+      "purl": "pkg:npm/%40turf/polygon-smooth@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4836,11 +4867,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/polygon-tangents@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/polygon-tangents@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "polygon-tangents",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Finds the tangents of a polygon from a point.",
       "licenses": [
         {
@@ -4849,7 +4880,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/polygon-tangents@7.4.0",
+      "purl": "pkg:npm/%40turf/polygon-tangents@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4867,73 +4898,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/quadrat-analysis@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "quadrat-analysis",
-      "version": "7.4.0",
-      "description": "Quadrat analysis lays a set of equal-size areas(quadrat) over the study area and counts the number of features in each quadrat and creates a frequency table.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/quadrat-analysis@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/random@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "random",
-      "version": "7.4.0",
-      "description": "Generates random points, lines, or polygons for testing.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/random@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/polygonize@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/polygonize@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "polygonize",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Polygonizes a set of lines that represents edges in a planar graph.",
       "licenses": [
         {
@@ -4942,7 +4911,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/polygonize@7.4.0",
+      "purl": "pkg:npm/%40turf/polygonize@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4960,11 +4929,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/rewind@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/quadrat-analysis@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "quadrat-analysis",
+      "version": "7.5.1",
+      "description": "Quadrat analysis lays a set of equal-size areas(quadrat) over the study area and counts the number of features in each quadrat and creates a frequency table.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/quadrat-analysis@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/random@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "random",
+      "version": "7.5.1",
+      "description": "Generates random points, lines, or polygons for testing.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/random@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/rewind@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "rewind",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Rewind using Shoelace Formula.",
       "licenses": [
         {
@@ -4973,7 +5004,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/rewind@7.4.0",
+      "purl": "pkg:npm/%40turf/rewind@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -4991,135 +5022,11 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/sample@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "sample",
-      "version": "7.4.0",
-      "description": "Takes a FeatureCollection and returns a FeatureCollection with given number of features at random.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/sample@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/shortest-path@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "shortest-path",
-      "version": "7.4.0",
-      "description": "Returns the shortest path from start to end without colliding with any Feature in obstacles.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/shortest-path@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/transform-scale@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "transform-scale",
-      "version": "7.4.0",
-      "description": "Changes the size of a geometry by scaling it up or down.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/transform-scale@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/simplify@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "simplify",
-      "version": "7.4.0",
-      "description": "Reduces the number of points in a shape while keeping its overall look.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/simplify@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/sector@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/sector@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "sector",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Creates a circular sector of a circle.",
       "licenses": [
         {
@@ -5128,7 +5035,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/sector@7.4.0",
+      "purl": "pkg:npm/%40turf/sector@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5146,12 +5053,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/standard-deviational-ellipse@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/sample@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "standard-deviational-ellipse",
-      "version": "7.4.0",
-      "description": "Takes a collection of features and returns a standard deviational ellipse.",
+      "name": "sample",
+      "version": "7.5.1",
+      "description": "Takes a FeatureCollection and returns a FeatureCollection with given number of features at random.",
       "licenses": [
         {
           "license": {
@@ -5159,7 +5066,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/standard-deviational-ellipse@7.4.0",
+      "purl": "pkg:npm/%40turf/sample@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5177,11 +5084,104 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/square@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/shortest-path@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "shortest-path",
+      "version": "7.5.1",
+      "description": "Returns the shortest path from start to end without colliding with any Feature in obstacles.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/shortest-path@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/transform-scale@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "transform-scale",
+      "version": "7.5.1",
+      "description": "Changes the size of a geometry by scaling it up or down.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/transform-scale@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/simplify@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "simplify",
+      "version": "7.5.1",
+      "description": "Reduces the number of points in a shape while keeping its overall look.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/simplify@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/square@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "square",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a bounding box and calculates the minimum square bounding box that would contain the input.",
       "licenses": [
         {
@@ -5190,7 +5190,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/square@7.4.0",
+      "purl": "pkg:npm/%40turf/square@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5208,11 +5208,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/tesselate@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/standard-deviational-ellipse@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "standard-deviational-ellipse",
+      "version": "7.5.1",
+      "description": "Takes a collection of features and returns a standard deviational ellipse.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/standard-deviational-ellipse@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/tag@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "tag",
+      "version": "7.5.1",
+      "description": "Takes a set of points and a set of polygons and/or multipolygons and performs a spatial join.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/tag@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/tesselate@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "tesselate",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Tesselates a polygon or multipolygon into a collection of triangle polygons using earcut.",
       "licenses": [
         {
@@ -5221,7 +5283,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/tesselate@7.4.0",
+      "purl": "pkg:npm/%40turf/tesselate@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5299,12 +5361,12 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/tag@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/transform-translate@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
-      "name": "tag",
-      "version": "7.4.0",
-      "description": "Takes a set of points and a set of polygons and/or multipolygons and performs a spatial join.",
+      "name": "transform-translate",
+      "version": "7.5.1",
+      "description": "Moves a shape or location in a specific direction.",
       "licenses": [
         {
           "license": {
@@ -5312,7 +5374,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/tag@7.4.0",
+      "purl": "pkg:npm/%40turf/transform-translate@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5330,11 +5392,73 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40turf/voronoi@7.4.0",
+      "bom-ref": "pkg:npm/%40turf/union@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "union",
+      "version": "7.5.1",
+      "description": "Combines two or more polygons into a single polygon.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/union@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/unkink-polygon@7.5.1",
+      "author": "Turf Authors",
+      "group": "@turf",
+      "name": "unkink-polygon",
+      "version": "7.5.1",
+      "description": "Takes a kinked polygon and returns a feature collection of polygons that have no kinks.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40turf/unkink-polygon@7.5.1",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Turfjs/turf"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Turfjs/turf/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/Turfjs/turf.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40turf/voronoi@7.5.1",
       "author": "Turf Authors",
       "group": "@turf",
       "name": "voronoi",
-      "version": "7.4.0",
+      "version": "7.5.1",
       "description": "Takes a collection of points and a bounding box, and returns a collection of Voronoi polygons.",
       "licenses": [
         {
@@ -5343,7 +5467,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40turf/voronoi@7.4.0",
+      "purl": "pkg:npm/%40turf/voronoi@7.5.1",
       "externalReferences": [
         {
           "type": "website",
@@ -5416,99 +5540,6 @@
         {
           "type": "vcs",
           "url": "git+https://github.com/d3/d3-voronoi.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/union@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "union",
-      "version": "7.4.0",
-      "description": "Combines two or more polygons into a single polygon.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/union@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/unkink-polygon@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "unkink-polygon",
-      "version": "7.4.0",
-      "description": "Takes a kinked polygon and returns a feature collection of polygons that have no kinks.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/unkink-polygon@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/%40turf/transform-translate@7.4.0",
-      "author": "Turf Authors",
-      "group": "@turf",
-      "name": "transform-translate",
-      "version": "7.4.0",
-      "description": "Moves a shape or location in a specific direction.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40turf/transform-translate@7.4.0",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/Turfjs/turf"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Turfjs/turf/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/Turfjs/turf.git"
         }
       ]
     },
@@ -6877,31 +6908,31 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/zstddec@0.2.0",
-      "author": "Don McCurdy",
-      "name": "zstddec",
-      "version": "0.2.0",
-      "description": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
+      "bom-ref": "pkg:npm/xml-utils@1.10.2",
+      "author": "Daniel J. Dufour",
+      "name": "xml-utils",
+      "version": "1.10.2",
+      "description": "Parse XML without Blowing Up Your Bundle Size",
       "licenses": [
         {
           "license": {
-            "name": "MIT AND BSD-3-Clause"
+            "id": "CC0-1.0"
           }
         }
       ],
-      "purl": "pkg:npm/zstddec@0.2.0",
+      "purl": "pkg:npm/xml-utils@1.10.2",
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://github.com/donmccurdy/zstddec#readme"
+          "url": "https://github.com/DanielJDufour/xml-utils#readme"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/donmccurdy/zstddec/issues"
+          "url": "https://github.com/DanielJDufour/xml-utils/issues"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/donmccurdy/zstddec.git"
+          "url": "git+https://github.com/DanielJDufour/xml-utils.git"
         }
       ]
     },
@@ -6936,31 +6967,31 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/xml-utils@1.10.2",
-      "author": "Daniel J. Dufour",
-      "name": "xml-utils",
-      "version": "1.10.2",
-      "description": "Parse XML without Blowing Up Your Bundle Size",
+      "bom-ref": "pkg:npm/zstddec@0.2.0",
+      "author": "Don McCurdy",
+      "name": "zstddec",
+      "version": "0.2.0",
+      "description": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
       "licenses": [
         {
           "license": {
-            "id": "CC0-1.0"
+            "name": "MIT AND BSD-3-Clause"
           }
         }
       ],
-      "purl": "pkg:npm/xml-utils@1.10.2",
+      "purl": "pkg:npm/zstddec@0.2.0",
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://github.com/DanielJDufour/xml-utils#readme"
+          "url": "https://github.com/donmccurdy/zstddec#readme"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/DanielJDufour/xml-utils/issues"
+          "url": "https://github.com/donmccurdy/zstddec/issues"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/DanielJDufour/xml-utils.git"
+          "url": "git+https://github.com/donmccurdy/zstddec.git"
         }
       ]
     },
@@ -7332,70 +7363,67 @@
       "ref": "pkg:npm/tslib@2.8.1"
     },
     {
-      "ref": "pkg:npm/%40turf/helpers@7.4.0"
+      "ref": "pkg:npm/%40turf/helpers@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/invariant@7.4.0"
+      "ref": "pkg:npm/%40turf/invariant@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/bearing@7.4.0",
+      "ref": "pkg:npm/%40turf/bearing@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/helpers@7.4.0",
-        "pkg:npm/%40turf/invariant@7.4.0"
+        "pkg:npm/%40turf/helpers@7.5.1",
+        "pkg:npm/%40turf/invariant@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/destination@7.4.0"
+      "ref": "pkg:npm/%40turf/destination@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/distance@7.4.0"
+      "ref": "pkg:npm/%40turf/distance@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/along@7.4.0",
+      "ref": "pkg:npm/%40turf/along@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/bearing@7.4.0",
-        "pkg:npm/%40turf/destination@7.4.0",
-        "pkg:npm/%40turf/distance@7.4.0"
+        "pkg:npm/%40turf/bearing@7.5.1",
+        "pkg:npm/%40turf/destination@7.5.1",
+        "pkg:npm/%40turf/distance@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/meta@7.4.0"
+      "ref": "pkg:npm/%40turf/rhumb-bearing@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/area@7.4.0",
+      "ref": "pkg:npm/%40turf/angle@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/meta@7.4.0"
+        "pkg:npm/%40turf/rhumb-bearing@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/bbox@7.4.0"
+      "ref": "pkg:npm/%40turf/meta@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/rhumb-bearing@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/angle@7.4.0",
+      "ref": "pkg:npm/%40turf/area@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/rhumb-bearing@7.4.0"
+        "pkg:npm/%40turf/meta@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/bbox-polygon@7.4.0"
+      "ref": "pkg:npm/%40turf/bbox@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/bbox-clip@7.4.0"
+      "ref": "pkg:npm/%40turf/bbox-clip@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-clockwise@7.4.0"
+      "ref": "pkg:npm/%40turf/bbox-polygon@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/bezier-spline@7.4.0"
+      "ref": "pkg:npm/%40turf/bezier-spline@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-concave@7.4.0"
+      "ref": "pkg:npm/%40turf/boolean-clockwise@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-point-on-line@7.4.0"
+      "ref": "pkg:npm/%40turf/boolean-concave@7.5.1"
     },
     {
       "ref": "pkg:npm/robust-predicates@3.0.2"
@@ -7407,10 +7435,13 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-point-in-polygon@7.4.0",
+      "ref": "pkg:npm/%40turf/boolean-point-in-polygon@7.5.1",
       "dependsOn": [
         "pkg:npm/point-in-polygon-hao@1.2.4"
       ]
+    },
+    {
+      "ref": "pkg:npm/%40turf/boolean-point-on-line@7.5.1"
     },
     {
       "ref": "pkg:npm/quickselect@2.0.0"
@@ -7422,13 +7453,10 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/geojson-rbush@7.4.0",
+      "ref": "pkg:npm/%40turf/geojson-rbush@7.5.1",
       "dependsOn": [
         "pkg:npm/rbush@3.0.1"
       ]
-    },
-    {
-      "ref": "pkg:npm/%40turf/line-segment@7.4.0"
     },
     {
       "ref": "pkg:npm/robust-predicates@2.0.4"
@@ -7437,84 +7465,88 @@
       "ref": "pkg:npm/tinyqueue@2.0.3"
     },
     {
-      "ref": "pkg:npm/%40turf/line-intersect@7.4.0",
+      "ref": "pkg:npm/%40turf/line-intersect@7.5.1",
       "dependsOn": [
         "pkg:npm/robust-predicates@2.0.4",
         "pkg:npm/tinyqueue@2.0.3"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/nearest-point-on-line@7.4.0"
+      "ref": "pkg:npm/%40turf/line-segment@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/truncate@7.4.0"
+      "ref": "pkg:npm/%40turf/nearest-point-on-line@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/line-split@7.4.0",
+      "ref": "pkg:npm/%40turf/truncate@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/line-split@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/geojson-rbush@7.4.0",
-        "pkg:npm/%40turf/line-segment@7.4.0",
-        "pkg:npm/%40turf/line-intersect@7.4.0",
-        "pkg:npm/%40turf/nearest-point-on-line@7.4.0",
-        "pkg:npm/%40turf/truncate@7.4.0"
+        "pkg:npm/%40turf/geojson-rbush@7.5.1",
+        "pkg:npm/%40turf/line-intersect@7.5.1",
+        "pkg:npm/%40turf/line-segment@7.5.1",
+        "pkg:npm/%40turf/nearest-point-on-line@7.5.1",
+        "pkg:npm/%40turf/truncate@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-contains@7.4.0",
+      "ref": "pkg:npm/%40turf/boolean-contains@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/boolean-point-on-line@7.4.0",
-        "pkg:npm/%40turf/boolean-point-in-polygon@7.4.0",
-        "pkg:npm/%40turf/line-split@7.4.0"
-      ]
-    },
-    {
-      "ref": "pkg:npm/%40turf/polygon-to-line@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/boolean-disjoint@7.4.0",
-      "dependsOn": [
-        "pkg:npm/%40turf/polygon-to-line@7.4.0"
+        "pkg:npm/%40turf/boolean-point-in-polygon@7.5.1",
+        "pkg:npm/%40turf/boolean-point-on-line@7.5.1",
+        "pkg:npm/%40turf/line-split@7.5.1"
       ]
     },
     {
       "ref": "pkg:npm/geojson-equality-ts@1.0.2"
     },
     {
-      "ref": "pkg:npm/%40turf/clean-coords@7.4.0"
+      "ref": "pkg:npm/%40turf/clean-coords@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-equal@7.4.0",
+      "ref": "pkg:npm/%40turf/boolean-equal@7.5.1",
       "dependsOn": [
         "pkg:npm/geojson-equality-ts@1.0.2",
-        "pkg:npm/%40turf/clean-coords@7.4.0"
+        "pkg:npm/%40turf/clean-coords@7.5.1"
       ]
+    },
+    {
+      "ref": "pkg:npm/%40turf/polygon-to-line@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/boolean-crosses@7.5.1",
+      "dependsOn": [
+        "pkg:npm/%40turf/boolean-equal@7.5.1",
+        "pkg:npm/%40turf/polygon-to-line@7.5.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40turf/boolean-disjoint@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/boolean-intersects@7.5.1"
     },
     {
       "ref": "pkg:npm/fast-deep-equal@3.1.3"
     },
     {
-      "ref": "pkg:npm/%40turf/line-overlap@7.4.0",
+      "ref": "pkg:npm/%40turf/line-overlap@7.5.1",
       "dependsOn": [
         "pkg:npm/fast-deep-equal@3.1.3"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-overlap@7.4.0",
+      "ref": "pkg:npm/%40turf/boolean-overlap@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/line-overlap@7.4.0"
+        "pkg:npm/%40turf/line-overlap@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-intersects@7.4.0"
+      "ref": "pkg:npm/%40turf/boolean-parallel@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-crosses@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/boolean-parallel@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/boolean-touches@7.4.0"
+      "ref": "pkg:npm/%40turf/boolean-touches@7.5.1"
     },
     {
       "ref": "pkg:npm/quickselect@1.1.1"
@@ -7532,13 +7564,13 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-valid@7.4.0",
+      "ref": "pkg:npm/%40turf/boolean-valid@7.5.1",
       "dependsOn": [
         "pkg:npm/geojson-polygon-self-intersections@1.2.2"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/boolean-within@7.4.0"
+      "ref": "pkg:npm/%40turf/boolean-within@7.5.1"
     },
     {
       "ref": "pkg:npm/jsts@2.7.1"
@@ -7565,37 +7597,36 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/center@7.4.0"
+      "ref": "pkg:npm/%40turf/center@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/clone@7.4.0"
+      "ref": "pkg:npm/%40turf/clone@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/projection@7.4.0",
+      "ref": "pkg:npm/%40turf/projection@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/clone@7.4.0"
+        "pkg:npm/%40turf/clone@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/buffer@7.4.0",
+      "ref": "pkg:npm/%40turf/buffer@7.5.1",
       "dependsOn": [
         "pkg:npm/%40turf/jsts@2.7.2",
         "pkg:npm/d3-geo@2.0.2",
-        "pkg:npm/%40turf/center@7.4.0",
-        "pkg:npm/%40turf/projection@7.4.0"
+        "pkg:npm/%40turf/center@7.5.1",
+        "pkg:npm/%40turf/projection@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/center-mean@7.4.0"
+      "ref": "pkg:npm/%40turf/center-mean@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/centroid@7.4.0"
+      "ref": "pkg:npm/%40turf/centroid@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/center-median@7.4.0",
+      "ref": "pkg:npm/%40turf/center-median@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/center-mean@7.4.0",
-        "pkg:npm/%40turf/centroid@7.4.0"
+        "pkg:npm/%40turf/centroid@7.5.1"
       ]
     },
     {
@@ -7608,37 +7639,40 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/convex@7.4.0",
+      "ref": "pkg:npm/%40turf/convex@7.5.1",
       "dependsOn": [
         "pkg:npm/concaveman@1.2.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/center-of-mass@7.4.0",
+      "ref": "pkg:npm/%40turf/center-of-mass@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/convex@7.4.0"
+        "pkg:npm/%40turf/convex@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/circle@7.4.0"
+      "ref": "pkg:npm/%40turf/circle@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/clusters@7.4.0"
+      "ref": "pkg:npm/%40turf/clusters@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/clusters-dbscan@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/collect@7.4.0"
+      "ref": "pkg:npm/%40turf/clusters-dbscan@7.5.1"
     },
     {
       "ref": "pkg:npm/skmeans@0.9.7"
     },
     {
-      "ref": "pkg:npm/%40turf/clusters-kmeans@7.4.0",
+      "ref": "pkg:npm/%40turf/clusters-kmeans@7.5.1",
       "dependsOn": [
         "pkg:npm/skmeans@0.9.7"
       ]
+    },
+    {
+      "ref": "pkg:npm/%40turf/collect@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/combine@7.5.1"
     },
     {
       "ref": "pkg:npm/commander@2.20.3"
@@ -7653,18 +7687,15 @@
       "ref": "pkg:npm/topojson-server@3.0.1"
     },
     {
-      "ref": "pkg:npm/%40turf/tin@7.4.0"
+      "ref": "pkg:npm/%40turf/tin@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/concave@7.4.0",
+      "ref": "pkg:npm/%40turf/concave@7.5.1",
       "dependsOn": [
         "pkg:npm/topojson-client@3.1.0",
         "pkg:npm/topojson-server@3.0.1",
-        "pkg:npm/%40turf/tin@7.4.0"
+        "pkg:npm/%40turf/tin@7.5.1"
       ]
-    },
-    {
-      "ref": "pkg:npm/%40turf/combine@7.4.0"
     },
     {
       "ref": "pkg:npm/bignumber.js@9.3.1"
@@ -7680,214 +7711,221 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/difference@7.4.0",
+      "ref": "pkg:npm/%40turf/difference@7.5.1",
       "dependsOn": [
         "pkg:npm/polyclip-ts@0.16.8"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/flatten@7.4.0"
+      "ref": "pkg:npm/%40turf/length@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/dissolve@7.4.0",
+      "ref": "pkg:npm/%40turf/directional-mean@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/flatten@7.4.0"
+        "pkg:npm/%40turf/length@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/length@7.4.0"
+      "ref": "pkg:npm/%40turf/flatten@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/directional-mean@7.4.0",
+      "ref": "pkg:npm/%40turf/dissolve@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/length@7.4.0"
+        "pkg:npm/%40turf/flatten@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/distance-weight@7.4.0"
+      "ref": "pkg:npm/%40turf/distance-weight@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/envelope@7.4.0"
+      "ref": "pkg:npm/%40turf/rhumb-destination@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/rhumb-destination@7.4.0"
+      "ref": "pkg:npm/%40turf/rhumb-distance@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/rhumb-distance@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/transform-rotate@7.4.0",
+      "ref": "pkg:npm/%40turf/transform-rotate@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/rhumb-destination@7.4.0",
-        "pkg:npm/%40turf/rhumb-distance@7.4.0"
+        "pkg:npm/%40turf/rhumb-destination@7.5.1",
+        "pkg:npm/%40turf/rhumb-distance@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/ellipse@7.4.0",
+      "ref": "pkg:npm/%40turf/ellipse@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/transform-rotate@7.4.0"
+        "pkg:npm/%40turf/transform-rotate@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/explode@7.4.0"
+      "ref": "pkg:npm/%40turf/envelope@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/flip@7.4.0"
+      "ref": "pkg:npm/%40turf/explode@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/flip@7.5.1"
     },
     {
       "ref": "pkg:npm/arc@0.2.0"
     },
     {
-      "ref": "pkg:npm/%40turf/great-circle@7.4.0",
+      "ref": "pkg:npm/%40turf/great-circle@7.5.1",
       "dependsOn": [
         "pkg:npm/arc@0.2.0"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/intersect@7.4.0"
+      "ref": "pkg:npm/%40turf/intersect@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/hex-grid@7.4.0",
+      "ref": "pkg:npm/%40turf/hex-grid@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/intersect@7.4.0"
+        "pkg:npm/%40turf/intersect@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/point-grid@7.4.0"
+      "ref": "pkg:npm/%40turf/point-grid@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/triangle-grid@7.4.0"
+      "ref": "pkg:npm/%40turf/rectangle-grid@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/rectangle-grid@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/square-grid@7.4.0",
+      "ref": "pkg:npm/%40turf/square-grid@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/rectangle-grid@7.4.0"
+        "pkg:npm/%40turf/rectangle-grid@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/interpolate@7.4.0",
+      "ref": "pkg:npm/%40turf/triangle-grid@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/interpolate@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/point-grid@7.4.0",
-        "pkg:npm/%40turf/triangle-grid@7.4.0",
-        "pkg:npm/%40turf/square-grid@7.4.0"
+        "pkg:npm/%40turf/hex-grid@7.5.1",
+        "pkg:npm/%40turf/point-grid@7.5.1",
+        "pkg:npm/%40turf/square-grid@7.5.1",
+        "pkg:npm/%40turf/triangle-grid@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/isobands@7.4.0"
+      "ref": "pkg:npm/%40turf/isobands@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/isolines@7.4.0"
+      "ref": "pkg:npm/%40turf/kinks@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/kinks@7.4.0"
+      "ref": "pkg:npm/%40turf/isolines@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/line-arc@7.4.0"
+      "ref": "pkg:npm/%40turf/line-arc@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/line-offset@7.4.0"
+      "ref": "pkg:npm/%40turf/line-slice-along@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/line-slice@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/line-slice-along@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/line-chunk@7.4.0",
+      "ref": "pkg:npm/%40turf/line-chunk@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/line-slice-along@7.4.0"
+        "pkg:npm/%40turf/line-slice-along@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/line-to-polygon@7.4.0"
+      "ref": "pkg:npm/%40turf/line-offset@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/midpoint@7.4.0"
+      "ref": "pkg:npm/%40turf/line-slice@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/moran-index@7.4.0"
+      "ref": "pkg:npm/%40turf/line-to-polygon@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/mask@7.4.0"
+      "ref": "pkg:npm/%40turf/mask@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/nearest-point@7.4.0"
+      "ref": "pkg:npm/%40turf/midpoint@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/nearest-neighbor-analysis@7.4.0",
+      "ref": "pkg:npm/%40turf/moran-index@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/nearest-point@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/nearest-neighbor-analysis@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/nearest-point@7.4.0"
+        "pkg:npm/%40turf/nearest-point@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/point-to-line-distance@7.4.0"
+      "ref": "pkg:npm/%40turf/point-to-line-distance@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/nearest-point-to-line@7.4.0",
+      "ref": "pkg:npm/%40turf/nearest-point-to-line@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/point-to-line-distance@7.4.0"
+        "pkg:npm/%40turf/point-to-line-distance@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/planepoint@7.4.0"
+      "ref": "pkg:npm/%40turf/orthogonalize@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/point-on-feature@7.4.0"
+      "ref": "pkg:npm/%40turf/planepoint@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/point-to-polygon-distance@7.4.0"
+      "ref": "pkg:npm/%40turf/point-on-feature@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/points-within-polygon@7.4.0"
+      "ref": "pkg:npm/%40turf/point-to-polygon-distance@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/polygon-smooth@7.4.0"
+      "ref": "pkg:npm/%40turf/points-within-polygon@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/polygon-tangents@7.4.0"
+      "ref": "pkg:npm/%40turf/polygon-smooth@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/random@7.4.0"
+      "ref": "pkg:npm/%40turf/polygon-tangents@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/quadrat-analysis@7.4.0",
+      "ref": "pkg:npm/%40turf/polygonize@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/random@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/quadrat-analysis@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/random@7.4.0"
+        "pkg:npm/%40turf/random@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/polygonize@7.4.0"
+      "ref": "pkg:npm/%40turf/rewind@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/rewind@7.4.0"
+      "ref": "pkg:npm/%40turf/sector@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/sample@7.4.0"
+      "ref": "pkg:npm/%40turf/sample@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/transform-scale@7.4.0"
+      "ref": "pkg:npm/%40turf/transform-scale@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/shortest-path@7.4.0",
+      "ref": "pkg:npm/%40turf/shortest-path@7.5.1",
       "dependsOn": [
-        "pkg:npm/%40turf/transform-scale@7.4.0"
+        "pkg:npm/%40turf/transform-scale@7.5.1"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/simplify@7.4.0"
+      "ref": "pkg:npm/%40turf/simplify@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/sector@7.4.0"
+      "ref": "pkg:npm/%40turf/square@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/standard-deviational-ellipse@7.4.0"
+      "ref": "pkg:npm/%40turf/standard-deviational-ellipse@7.5.1"
     },
     {
-      "ref": "pkg:npm/%40turf/square@7.4.0"
+      "ref": "pkg:npm/%40turf/tag@7.5.1"
     },
     {
       "ref": "pkg:npm/%40types/earcut@2.1.4"
@@ -7896,14 +7934,20 @@
       "ref": "pkg:npm/earcut@2.2.4"
     },
     {
-      "ref": "pkg:npm/%40turf/tesselate@7.4.0",
+      "ref": "pkg:npm/%40turf/tesselate@7.5.1",
       "dependsOn": [
         "pkg:npm/%40types/earcut@2.1.4",
         "pkg:npm/earcut@2.2.4"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/tag@7.4.0"
+      "ref": "pkg:npm/%40turf/transform-translate@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/union@7.5.1"
+    },
+    {
+      "ref": "pkg:npm/%40turf/unkink-polygon@7.5.1"
     },
     {
       "ref": "pkg:npm/%40types/d3-voronoi@1.1.12"
@@ -7912,101 +7956,92 @@
       "ref": "pkg:npm/d3-voronoi@1.1.2"
     },
     {
-      "ref": "pkg:npm/%40turf/voronoi@7.4.0",
+      "ref": "pkg:npm/%40turf/voronoi@7.5.1",
       "dependsOn": [
         "pkg:npm/%40types/d3-voronoi@1.1.12",
         "pkg:npm/d3-voronoi@1.1.2"
       ]
     },
     {
-      "ref": "pkg:npm/%40turf/union@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/unkink-polygon@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/transform-translate@7.4.0"
-    },
-    {
-      "ref": "pkg:npm/%40turf/turf@7.4.0",
+      "ref": "pkg:npm/%40turf/turf@7.5.1",
       "dependsOn": [
         "pkg:npm/%40types/geojson@7946.0.16",
         "pkg:npm/%40types/kdbush@3.0.5",
         "pkg:npm/tslib@2.8.1",
-        "pkg:npm/%40turf/along@7.4.0",
-        "pkg:npm/%40turf/area@7.4.0",
-        "pkg:npm/%40turf/bbox@7.4.0",
-        "pkg:npm/%40turf/angle@7.4.0",
-        "pkg:npm/%40turf/bbox-polygon@7.4.0",
-        "pkg:npm/%40turf/bbox-clip@7.4.0",
-        "pkg:npm/%40turf/boolean-clockwise@7.4.0",
-        "pkg:npm/%40turf/bezier-spline@7.4.0",
-        "pkg:npm/%40turf/boolean-concave@7.4.0",
-        "pkg:npm/%40turf/boolean-contains@7.4.0",
-        "pkg:npm/%40turf/boolean-disjoint@7.4.0",
-        "pkg:npm/%40turf/boolean-equal@7.4.0",
-        "pkg:npm/%40turf/boolean-overlap@7.4.0",
-        "pkg:npm/%40turf/boolean-intersects@7.4.0",
-        "pkg:npm/%40turf/boolean-crosses@7.4.0",
-        "pkg:npm/%40turf/boolean-parallel@7.4.0",
-        "pkg:npm/%40turf/boolean-touches@7.4.0",
-        "pkg:npm/%40turf/boolean-valid@7.4.0",
-        "pkg:npm/%40turf/boolean-within@7.4.0",
-        "pkg:npm/%40turf/buffer@7.4.0",
-        "pkg:npm/%40turf/center-median@7.4.0",
-        "pkg:npm/%40turf/center-of-mass@7.4.0",
-        "pkg:npm/%40turf/circle@7.4.0",
-        "pkg:npm/%40turf/clusters@7.4.0",
-        "pkg:npm/%40turf/clusters-dbscan@7.4.0",
-        "pkg:npm/%40turf/collect@7.4.0",
-        "pkg:npm/%40turf/clusters-kmeans@7.4.0",
-        "pkg:npm/%40turf/concave@7.4.0",
-        "pkg:npm/%40turf/combine@7.4.0",
-        "pkg:npm/%40turf/difference@7.4.0",
-        "pkg:npm/%40turf/dissolve@7.4.0",
-        "pkg:npm/%40turf/directional-mean@7.4.0",
-        "pkg:npm/%40turf/distance-weight@7.4.0",
-        "pkg:npm/%40turf/envelope@7.4.0",
-        "pkg:npm/%40turf/ellipse@7.4.0",
-        "pkg:npm/%40turf/explode@7.4.0",
-        "pkg:npm/%40turf/flip@7.4.0",
-        "pkg:npm/%40turf/great-circle@7.4.0",
-        "pkg:npm/%40turf/hex-grid@7.4.0",
-        "pkg:npm/%40turf/interpolate@7.4.0",
-        "pkg:npm/%40turf/isobands@7.4.0",
-        "pkg:npm/%40turf/isolines@7.4.0",
-        "pkg:npm/%40turf/kinks@7.4.0",
-        "pkg:npm/%40turf/line-arc@7.4.0",
-        "pkg:npm/%40turf/line-offset@7.4.0",
-        "pkg:npm/%40turf/line-slice@7.4.0",
-        "pkg:npm/%40turf/line-chunk@7.4.0",
-        "pkg:npm/%40turf/line-to-polygon@7.4.0",
-        "pkg:npm/%40turf/midpoint@7.4.0",
-        "pkg:npm/%40turf/moran-index@7.4.0",
-        "pkg:npm/%40turf/mask@7.4.0",
-        "pkg:npm/%40turf/nearest-neighbor-analysis@7.4.0",
-        "pkg:npm/%40turf/nearest-point-to-line@7.4.0",
-        "pkg:npm/%40turf/planepoint@7.4.0",
-        "pkg:npm/%40turf/point-on-feature@7.4.0",
-        "pkg:npm/%40turf/point-to-polygon-distance@7.4.0",
-        "pkg:npm/%40turf/points-within-polygon@7.4.0",
-        "pkg:npm/%40turf/polygon-smooth@7.4.0",
-        "pkg:npm/%40turf/polygon-tangents@7.4.0",
-        "pkg:npm/%40turf/quadrat-analysis@7.4.0",
-        "pkg:npm/%40turf/polygonize@7.4.0",
-        "pkg:npm/%40turf/rewind@7.4.0",
-        "pkg:npm/%40turf/sample@7.4.0",
-        "pkg:npm/%40turf/shortest-path@7.4.0",
-        "pkg:npm/%40turf/simplify@7.4.0",
-        "pkg:npm/%40turf/sector@7.4.0",
-        "pkg:npm/%40turf/standard-deviational-ellipse@7.4.0",
-        "pkg:npm/%40turf/square@7.4.0",
-        "pkg:npm/%40turf/tesselate@7.4.0",
-        "pkg:npm/%40turf/tag@7.4.0",
-        "pkg:npm/%40turf/voronoi@7.4.0",
-        "pkg:npm/%40turf/union@7.4.0",
-        "pkg:npm/%40turf/unkink-polygon@7.4.0",
-        "pkg:npm/%40turf/transform-translate@7.4.0"
+        "pkg:npm/%40turf/along@7.5.1",
+        "pkg:npm/%40turf/angle@7.5.1",
+        "pkg:npm/%40turf/area@7.5.1",
+        "pkg:npm/%40turf/bbox@7.5.1",
+        "pkg:npm/%40turf/bbox-clip@7.5.1",
+        "pkg:npm/%40turf/bbox-polygon@7.5.1",
+        "pkg:npm/%40turf/bezier-spline@7.5.1",
+        "pkg:npm/%40turf/boolean-clockwise@7.5.1",
+        "pkg:npm/%40turf/boolean-concave@7.5.1",
+        "pkg:npm/%40turf/boolean-contains@7.5.1",
+        "pkg:npm/%40turf/boolean-crosses@7.5.1",
+        "pkg:npm/%40turf/boolean-disjoint@7.5.1",
+        "pkg:npm/%40turf/boolean-intersects@7.5.1",
+        "pkg:npm/%40turf/boolean-overlap@7.5.1",
+        "pkg:npm/%40turf/boolean-parallel@7.5.1",
+        "pkg:npm/%40turf/boolean-touches@7.5.1",
+        "pkg:npm/%40turf/boolean-valid@7.5.1",
+        "pkg:npm/%40turf/boolean-within@7.5.1",
+        "pkg:npm/%40turf/buffer@7.5.1",
+        "pkg:npm/%40turf/center-mean@7.5.1",
+        "pkg:npm/%40turf/center-median@7.5.1",
+        "pkg:npm/%40turf/center-of-mass@7.5.1",
+        "pkg:npm/%40turf/circle@7.5.1",
+        "pkg:npm/%40turf/clusters@7.5.1",
+        "pkg:npm/%40turf/clusters-dbscan@7.5.1",
+        "pkg:npm/%40turf/clusters-kmeans@7.5.1",
+        "pkg:npm/%40turf/collect@7.5.1",
+        "pkg:npm/%40turf/combine@7.5.1",
+        "pkg:npm/%40turf/concave@7.5.1",
+        "pkg:npm/%40turf/difference@7.5.1",
+        "pkg:npm/%40turf/directional-mean@7.5.1",
+        "pkg:npm/%40turf/dissolve@7.5.1",
+        "pkg:npm/%40turf/distance-weight@7.5.1",
+        "pkg:npm/%40turf/ellipse@7.5.1",
+        "pkg:npm/%40turf/envelope@7.5.1",
+        "pkg:npm/%40turf/explode@7.5.1",
+        "pkg:npm/%40turf/flip@7.5.1",
+        "pkg:npm/%40turf/great-circle@7.5.1",
+        "pkg:npm/%40turf/interpolate@7.5.1",
+        "pkg:npm/%40turf/isobands@7.5.1",
+        "pkg:npm/%40turf/kinks@7.5.1",
+        "pkg:npm/%40turf/isolines@7.5.1",
+        "pkg:npm/%40turf/line-arc@7.5.1",
+        "pkg:npm/%40turf/line-chunk@7.5.1",
+        "pkg:npm/%40turf/line-offset@7.5.1",
+        "pkg:npm/%40turf/line-slice@7.5.1",
+        "pkg:npm/%40turf/line-to-polygon@7.5.1",
+        "pkg:npm/%40turf/mask@7.5.1",
+        "pkg:npm/%40turf/midpoint@7.5.1",
+        "pkg:npm/%40turf/moran-index@7.5.1",
+        "pkg:npm/%40turf/nearest-neighbor-analysis@7.5.1",
+        "pkg:npm/%40turf/nearest-point-to-line@7.5.1",
+        "pkg:npm/%40turf/orthogonalize@7.5.1",
+        "pkg:npm/%40turf/planepoint@7.5.1",
+        "pkg:npm/%40turf/point-on-feature@7.5.1",
+        "pkg:npm/%40turf/point-to-polygon-distance@7.5.1",
+        "pkg:npm/%40turf/points-within-polygon@7.5.1",
+        "pkg:npm/%40turf/polygon-smooth@7.5.1",
+        "pkg:npm/%40turf/polygon-tangents@7.5.1",
+        "pkg:npm/%40turf/polygonize@7.5.1",
+        "pkg:npm/%40turf/quadrat-analysis@7.5.1",
+        "pkg:npm/%40turf/rewind@7.5.1",
+        "pkg:npm/%40turf/sector@7.5.1",
+        "pkg:npm/%40turf/sample@7.5.1",
+        "pkg:npm/%40turf/shortest-path@7.5.1",
+        "pkg:npm/%40turf/simplify@7.5.1",
+        "pkg:npm/%40turf/square@7.5.1",
+        "pkg:npm/%40turf/standard-deviational-ellipse@7.5.1",
+        "pkg:npm/%40turf/tag@7.5.1",
+        "pkg:npm/%40turf/tesselate@7.5.1",
+        "pkg:npm/%40turf/transform-translate@7.5.1",
+        "pkg:npm/%40turf/union@7.5.1",
+        "pkg:npm/%40turf/unkink-polygon@7.5.1",
+        "pkg:npm/%40turf/voronoi@7.5.1"
       ]
     },
     {
@@ -8208,13 +8243,13 @@
       "ref": "pkg:npm/web-worker@1.5.0"
     },
     {
-      "ref": "pkg:npm/zstddec@0.2.0"
+      "ref": "pkg:npm/xml-utils@1.10.2"
     },
     {
       "ref": "pkg:npm/zarrita@0.7.1"
     },
     {
-      "ref": "pkg:npm/xml-utils@1.10.2"
+      "ref": "pkg:npm/zstddec@0.2.0"
     },
     {
       "ref": "pkg:npm/pbf@5.1.2"
@@ -8252,7 +8287,7 @@
       "dependsOn": [
         "pkg:npm/%40mapbox/node-pre-gyp@2.0.3",
         "pkg:npm/%40terrestris/base-util@4.0.2",
-        "pkg:npm/%40turf/turf@7.4.0",
+        "pkg:npm/%40turf/turf@7.5.1",
         "pkg:npm/fast-xml-parser@5.12.1",
         "pkg:npm/geostyler-openlayers-parser@5.8.0",
         "pkg:npm/polygon-splitter@0.0.11",
@@ -8269,9 +8304,9 @@
         "pkg:npm/quick-lru@6.1.2",
         "pkg:npm/resolve-protobuf-schema@2.1.0",
         "pkg:npm/web-worker@1.5.0",
-        "pkg:npm/zstddec@0.2.0",
-        "pkg:npm/zarrita@0.7.1",
         "pkg:npm/xml-utils@1.10.2",
+        "pkg:npm/zarrita@0.7.1",
+        "pkg:npm/zstddec@0.2.0",
         "pkg:npm/pbf@5.1.2",
         "pkg:npm/geotiff@3.1.0-beta.0",
         "pkg:npm/ol@10.10.0"
