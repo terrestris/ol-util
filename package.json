@@ -91,7 +91,7 @@
     "rimraf": "6.1.6",
     "semantic-release": "25.0.9",
     "typedoc": "0.28.20",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "typescript-eslint": "8.77.0",
     "watch": "1.0.2",
     "whatwg-fetch": "3.6.20"
